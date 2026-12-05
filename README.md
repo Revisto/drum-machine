@@ -61,6 +61,62 @@ Drum Machine is a modern and intuitive application for creating, playing, and ma
 
 You can clone and run from GNOME Builder.
 
+To build manually, you need:
+
+- [Meson](https://mesonbuild.com/) and Ninja
+- GTK 4, libadwaita and PyGObject
+- [blueprint-compiler](https://gitlab.gnome.org/GNOME/blueprint-compiler)
+- gettext and desktop-file-utils
+- FFmpeg (for audio export)
+- The Python packages in [`requirements.txt`](requirements.txt) (pygame needs SDL2 and SDL2_mixer for audio)
+
+#### Linux
+
+Install the dependencies above with your distribution's package manager, then:
+
+```sh
+python3 -m venv --system-site-packages .venv
+.venv/bin/pip install -r requirements.txt
+
+PATH="$PWD/.venv/bin:$PATH" meson setup _build --prefix="$PWD/_install"
+PATH="$PWD/.venv/bin:$PATH" meson install -C _build
+
+XDG_DATA_DIRS="$PWD/_install/share:$XDG_DATA_DIRS" _install/bin/drum-machine
+```
+
+#### macOS
+
+Install the dependencies with [Homebrew](https://brew.sh/):
+
+```sh
+brew install meson ninja libadwaita pygobject3 blueprint-compiler gettext \
+  adwaita-icon-theme desktop-file-utils ffmpeg sdl2 sdl2_mixer sdl2_image sdl2_ttf
+```
+
+Create a virtual environment using the same Python version that Homebrew's
+PyGObject is built for (check with `ls $(brew --prefix pygobject3)/lib`).
+At the time of writing, this is 3.14:
+
+```sh
+$(brew --prefix)/bin/python3.14 -m venv --system-site-packages .venv
+.venv/bin/pip install -r requirements.txt
+```
+
+Then build and run:
+
+```sh
+export PATH="$PWD/.venv/bin:$(brew --prefix gettext)/bin:$PATH"
+meson setup _build --prefix="$PWD/_install"
+meson install -C _build
+
+XDG_DATA_DIRS="$PWD/_install/share:$(brew --prefix)/share" _install/bin/drum-machine
+```
+
+If the app fails with `mixer module not available`, pygame was built without
+SDL2_mixer. Make sure `sdl2_mixer` is installed and reinstall pygame with
+`.venv/bin/pip install --force-reinstall --no-cache-dir --no-deps pygame`
+(`--no-cache-dir` keeps pip from reusing a previously built wheel without audio).
+
 ## Contribute
 We need your help to make Drum Machine better!
 There are lots of features that can be added, and we would love to see your contributions.
