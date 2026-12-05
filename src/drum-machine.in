@@ -31,8 +31,10 @@ localedir = '@localedir@'
 
 sys.path.insert(1, pkgdatadir)
 signal.signal(signal.SIGINT, signal.SIG_DFL)
-locale.bindtextdomain('drum-machine', localedir)
-locale.textdomain('drum-machine')
+# Not available on all platforms (e.g. macOS)
+if hasattr(locale, 'bindtextdomain'):
+    locale.bindtextdomain('drum-machine', localedir)
+    locale.textdomain('drum-machine')
 gettext.install('drum-machine', localedir)
 
 if __name__ == '__main__':
