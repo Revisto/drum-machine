@@ -648,6 +648,11 @@ class DrumGridBuilder:
         beat_toggle.connect(
             "toggled", self.window.on_toggle_changed, drum_part, global_beat_index
         )
+        # "clicked" fires only on user interaction, unlike "toggled" which also
+        # fires on programmatic set_active() (e.g. loading a pattern)
+        beat_toggle.connect(
+            "clicked", self.window.on_toggle_clicked, drum_part, global_beat_index
+        )
 
         toggle_key_controller = Gtk.EventControllerKey.new()
         toggle_key_controller.connect(
@@ -658,7 +663,7 @@ class DrumGridBuilder:
         right_click_gesture = Gtk.GestureClick.new()
         right_click_gesture.set_button(Gdk.BUTTON_SECONDARY)
         right_click_gesture.connect(
-            "released", self.window._on_right_click_released, beat_toggle
+            "released", self.window._on_right_click_released, beat_toggle, drum_part
         )
         beat_toggle.add_controller(right_click_gesture)
 
