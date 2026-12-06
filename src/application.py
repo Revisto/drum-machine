@@ -27,6 +27,7 @@ gi.require_version("Gtk", "4.0")
 gi.require_version("Adw", "1")
 from gi.repository import Adw, Gio, Gtk
 from .window import DrumMachineWindow
+from .utils.shortcuts import platform_accels
 
 
 class DrumMachineApplication(Adw.Application):
@@ -101,4 +102,4 @@ class DrumMachineApplication(Adw.Application):
         action.connect("activate", callback)
         self.add_action(action)
         if shortcuts:
-            self.set_accels_for_action(f"app.{name}", shortcuts)
+            self.set_accels_for_action(f"app.{name}", platform_accels(shortcuts))
