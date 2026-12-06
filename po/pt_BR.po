@@ -4,25 +4,27 @@
 # Tiago Lucas FLach <tiagolucas9830@gmail.com>, 2025.
 # Rafael Fontenelle <rafaelff@gnome.org>, 2025.
 # Álvaro Burns <>, 2025.
-# Juliano de Souza Camargo <julianosc@pm.me>, 2025.
+# Mateus Cruzatto Ramos <cruzatto@proton.me>, 2026.
+# Juliano de Souza Camargo <julianosc@pm.me>, 2025-2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: drum-machine\n"
 "Report-Msgid-Bugs-To: https://github.com/revisto/drum-machine/issues\n"
-"POT-Creation-Date: 2025-09-20 15:25+0000\n"
-"PO-Revision-Date: 2025-09-20 18:56-0300\n"
+"POT-Creation-Date: 2026-10-21 04:25+0000\n"
+"PO-Revision-Date: 2026-12-06 09:29-0300\n"
 "Last-Translator: Juliano de Souza Camargo <julianosc@pm.me>\n"
-"Language-Team: Brazilian Portuguese <https://br.gnome.org/traducao>\n"
+"Language-Team: Brazilian Portuguese <https://br.gnome.org/traducao/>\n"
 "Language: pt_BR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Gtranslator 49.0\n"
+"X-Generator: Gtranslator 51.0\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
 #: data/io.github.revisto.drum-machine.desktop.in:2
-#: data/io.github.revisto.drum-machine.metainfo.xml.in:6 src/window.ui:69
+#: data/io.github.revisto.drum-machine.metainfo.xml.in:6 src/application.py:67
+#: src/window.ui:69
 msgid "Drum Machine"
 msgstr "Drum Machine"
 
@@ -52,50 +54,69 @@ msgid "Features:"
 msgstr "Características:"
 
 #: data/io.github.revisto.drum-machine.metainfo.xml.in:17
-msgid "Intuitive grid-based pattern editor"
-msgstr "Editor de padrões intuitivo baseado em grade"
+msgid "Intuitive grid-based pattern editor with infinite pages"
+msgstr "Editor de padrões intuitivo baseado em grade com páginas infinitas"
 
 #: data/io.github.revisto.drum-machine.metainfo.xml.in:18
+msgid "Custom samples: Add your own drum sounds with MIDI note mapping"
+msgstr ""
+"Amostras personalizadas: adicionar sua própria batida com mapeamento de "
+"notas MIDI"
+
+#: data/io.github.revisto.drum-machine.metainfo.xml.in:19
 msgid "Adjustable BPM control"
 msgstr "Controle de BPM ajustável"
 
-#: data/io.github.revisto.drum-machine.metainfo.xml.in:19
+#: data/io.github.revisto.drum-machine.metainfo.xml.in:20
 msgid "Volume control for overall mix"
 msgstr "Controle de volume para mixagem geral"
 
-#: data/io.github.revisto.drum-machine.metainfo.xml.in:20
-msgid "Save and load preset patterns"
-msgstr "Salvar e carregar padrões predefinidos"
-
 #: data/io.github.revisto.drum-machine.metainfo.xml.in:21
+msgid "Save and load patterns"
+msgstr "Salvar e carregar padrões"
+
+#: data/io.github.revisto.drum-machine.metainfo.xml.in:22
 msgid "Multiple drum sounds including kick, snare, hi-hat, and more"
 msgstr "Vários sons de bateria, incluindo bumbo, caixa, chimbau e muito mais"
 
-#: data/io.github.revisto.drum-machine.metainfo.xml.in:22
-msgid "Audio export feature with support for WAV, FLAC, Ogg, and MP3 formats"
-msgstr ""
-"Funcionalidade de exportar áudio com suporte para os formatos WAV, FLAC, Ogg "
-"e MP3"
-
 #: data/io.github.revisto.drum-machine.metainfo.xml.in:23
+msgid ""
+"Audio and MIDI export with support for WAV, FLAC, Ogg, MP3, and MIDI formats"
+msgstr ""
+"Exportação de áudio e MIDI com suporte para WAV, FLAC, Ogg, MP3, e formatos "
+"MIDI"
+
+#: data/io.github.revisto.drum-machine.metainfo.xml.in:24
 msgid "Metadata support for embedding artist name, song title, and cover art"
 msgstr ""
 "Suporte de metadados para embutir nome de artista, título da música, e arte "
 "da capa"
 
-#: data/io.github.revisto.drum-machine.metainfo.xml.in:24
+#: data/io.github.revisto.drum-machine.metainfo.xml.in:25
 msgid "Keyboard shortcuts for quick access to all functions"
 msgstr "Atalhos de teclado para acesso rápido a todas as funções"
 
-#: data/io.github.revisto.drum-machine.metainfo.xml.in:33
+#: data/io.github.revisto.drum-machine.metainfo.xml.in:34
 msgid "Drum Pattern Loaded in Light Mode"
 msgstr "Padrão de bateria carregado no modo claro"
 
-#: data/io.github.revisto.drum-machine.metainfo.xml.in:37
+#: data/io.github.revisto.drum-machine.metainfo.xml.in:38
 msgid "Drum Pattern Loaded in Dark Mode"
 msgstr "Padrão de bateria carregado no modo escuro"
 
-#: src/application.py:69
+#: data/io.github.revisto.drum-machine.metainfo.xml.in:49
+msgid "Revisto"
+msgstr "Revisão"
+
+#: src/application.py:74
+msgid ""
+"Drum Machine is a modern and intuitive application for creating, playing, "
+"and managing drum patterns."
+msgstr ""
+"Drum Machine é uma aplicação moderna e intuitiva para criar, tocar e "
+"gerenciar padrões de bateria."
+
+#: src/application.py:79
 msgid "translator-credits"
 msgstr ""
 "Álvaro Burns\n"
@@ -103,157 +124,618 @@ msgstr ""
 "Tiago Lucas FLach <tiagolucas9830@gmail.com>\n"
 "Juliano de Souza Camargo <julianosc@pm.me>"
 
-#: src/config/export_formats.py:43
+#: src/application.py:84
+msgid "Special thanks"
+msgstr "Agredecimentos especial"
+
+#: src/application.py:87
+msgid "Sounds"
+msgstr "Sons"
+
+#: src/application.py:88
+#, python-brace-format
+msgid "The drum samples used in this application are from {link}."
+msgstr ""
+"As amostras de bateria utilizadas neste aplicativo são provenientes de "
+"{link}."
+
+#: src/config/constants.py:25
+msgid "kick"
+msgstr ""
+
+#: src/config/constants.py:26
+msgid "kick-2"
+msgstr ""
+
+#: src/config/constants.py:27
+msgid "kick-3"
+msgstr ""
+
+#: src/config/constants.py:28
+msgid "snare"
+msgstr ""
+
+#: src/config/constants.py:29
+msgid "snare-2"
+msgstr ""
+
+#: src/config/constants.py:30
+msgid "hihat"
+msgstr ""
+
+#: src/config/constants.py:31
+msgid "hihat-2"
+msgstr ""
+
+#: src/config/constants.py:32
+msgid "clap"
+msgstr ""
+
+#: src/config/constants.py:33
+msgid "tom"
+msgstr ""
+
+#: src/config/constants.py:34
+msgid "crash"
+msgstr ""
+
+#: src/config/constants.py:39
+msgid "Shoot"
+msgstr ""
+
+#: src/config/constants.py:40
+msgid "Maybe Rock"
+msgstr ""
+
+#: src/config/constants.py:41
+msgid "Boom Boom"
+msgstr ""
+
+#: src/config/constants.py:42
+msgid "Night"
+msgstr ""
+
+#: src/config/constants.py:43
+msgid "Slow"
+msgstr ""
+
+#: src/config/constants.py:44
+msgid "Chill"
+msgstr ""
+
+#: src/config/export_formats.py:44
 msgid "MP3 files"
 msgstr "Arquivos MP3"
 
-#: src/config/export_formats.py:44
+#: src/config/export_formats.py:45
 msgid "MP3"
 msgstr "MP3"
 
-#: src/config/export_formats.py:50
+#: src/config/export_formats.py:51
 msgid "FLAC files"
 msgstr "Arquivos FLAC"
 
-#: src/config/export_formats.py:51
+#: src/config/export_formats.py:52
 msgid "FLAC (Lossless)"
 msgstr "FLAC (sem perdas)"
 
-#: src/config/export_formats.py:57
+#: src/config/export_formats.py:58
 msgid "Ogg files"
 msgstr "Arquivos Ogg"
 
-#: src/config/export_formats.py:58
+#: src/config/export_formats.py:59
 msgid "Ogg Vorbis"
 msgstr "Ogg Vorbis"
 
-#: src/config/export_formats.py:64
+#: src/config/export_formats.py:65
 msgid "WAV files"
 msgstr "Arquivos WAV"
 
-#: src/config/export_formats.py:65
+#: src/config/export_formats.py:66
 msgid "WAV (Uncompressed)"
 msgstr "WAV (sem compressão)"
 
-#: src/dialogs/audio_export_dialog.py:115
+#: src/dialogs/audio_export_dialog.py:119
 msgid "Save Audio File"
 msgstr "Salvar arquivo de áudio"
 
-#: src/dialogs/audio_export_dialog.py:139
+#: src/dialogs/audio_export_dialog.py:148
+#, python-brace-format
+msgid "Part “{}” is Silent"
+msgstr "Parte “{}” é Silenciosa."
+
+#: src/dialogs/audio_export_dialog.py:150
+#, python-brace-format
+msgid "Parts “{}” and “{}” are Silent"
+msgstr "Partes “{}” e “{}” são Sileciosas"
+
+#: src/dialogs/audio_export_dialog.py:154
+#, python-brace-format
+msgid "{} Parts are Silent"
+msgstr "Partes {} são Silenciosas"
+
+#: src/dialogs/audio_export_dialog.py:179
 msgid "Image files"
 msgstr "Arquivos de imagem"
 
-#: src/dialogs/audio_export_dialog.py:145
+#: src/dialogs/audio_export_dialog.py:185
 msgid "Select Cover Art"
 msgstr "Selecione a arte da capa"
 
-#: src/dialogs/audio_export_dialog.py:202
+#: src/dialogs/audio_export_dialog.py:245
+#, python-brace-format
 msgid "Audio exported to {}"
 msgstr "Áudio exportado para {}"
 
-#: src/dialogs/audio_export_dialog.py:207
+#: src/dialogs/audio_export_dialog.py:251
 msgid "Export failed"
 msgstr "Falha ao exportar"
 
-#: src/dialogs/audio_export_dialog.py:214
+#: src/dialogs/audio_export_dialog.py:258
 msgid "Export cancelled successfully"
 msgstr "Exportar cancelado com sucesso"
 
-#: src/handlers/file_dialog_handler.py:51
-msgid "Default Presets"
-msgstr "Predefinições padrão"
+#: src/dialogs/midi_mapping_dialog.py:22
+msgid "Acoustic Bass Drum"
+msgstr "Bumbo acústico"
 
-#: src/handlers/file_dialog_handler.py:83
-msgid "No Pattern"
-msgstr "Sem padrão"
+#: src/dialogs/midi_mapping_dialog.py:23
+msgid "Bass Drum 1"
+msgstr "Bumbo acústico 1"
 
-#: src/handlers/file_dialog_handler.py:84
-msgid "Please create a drum pattern before exporting audio."
-msgstr "Favor criar um padrão de bateria antes de exportar o áudio."
+#: src/dialogs/midi_mapping_dialog.py:24
+msgid "Side Stick"
+msgstr "Som de aro de caixa"
 
-#: src/handlers/file_dialog_handler.py:86
-msgid "_OK"
-msgstr "_OK"
+#: src/dialogs/midi_mapping_dialog.py:25
+msgid "Acoustic Snare"
+msgstr "Caixa"
 
-#: src/handlers/file_dialog_handler.py:109
-#: src/handlers/file_dialog_handler.py:177
+#: src/dialogs/midi_mapping_dialog.py:26
+msgid "Hand Clap"
+msgstr "Bater palmas"
+
+#: src/dialogs/midi_mapping_dialog.py:27
+msgid "Electric Snare"
+msgstr ""
+
+#: src/dialogs/midi_mapping_dialog.py:28
+msgid "Low Floor Tom"
+msgstr ""
+
+#: src/dialogs/midi_mapping_dialog.py:29
+msgid "Closed Hi Hat"
+msgstr ""
+
+#: src/dialogs/midi_mapping_dialog.py:30
+msgid "High Floor Tom"
+msgstr ""
+
+#: src/dialogs/midi_mapping_dialog.py:31
+msgid "Pedal Hi Hat"
+msgstr ""
+
+#: src/dialogs/midi_mapping_dialog.py:32
+msgid "Low Tom"
+msgstr ""
+
+#: src/dialogs/midi_mapping_dialog.py:33
+msgid "Open Hi Hat"
+msgstr ""
+
+#: src/dialogs/midi_mapping_dialog.py:34
+msgid "Low-Mid Tom"
+msgstr ""
+
+#: src/dialogs/midi_mapping_dialog.py:35
+msgid "Hi-Mid Tom"
+msgstr ""
+
+#: src/dialogs/midi_mapping_dialog.py:36
+msgid "Crash Cymbal 1"
+msgstr ""
+
+#: src/dialogs/midi_mapping_dialog.py:37
+msgid "High Tom"
+msgstr ""
+
+#: src/dialogs/midi_mapping_dialog.py:38
+msgid "Ride Cymbal 1"
+msgstr ""
+
+#: src/dialogs/midi_mapping_dialog.py:39
+msgid "Chinese Cymbal"
+msgstr ""
+
+#: src/dialogs/midi_mapping_dialog.py:40
+msgid "Ride Bell"
+msgstr ""
+
+#: src/dialogs/midi_mapping_dialog.py:41
+msgid "Tambourine"
+msgstr ""
+
+#: src/dialogs/midi_mapping_dialog.py:42
+msgid "Splash Cymbal"
+msgstr ""
+
+#: src/dialogs/midi_mapping_dialog.py:43
+msgid "Cowbell"
+msgstr ""
+
+#: src/dialogs/midi_mapping_dialog.py:44
+msgid "Crash Cymbal 2"
+msgstr ""
+
+#: src/dialogs/midi_mapping_dialog.py:45
+msgid "Vibraslap"
+msgstr ""
+
+#: src/dialogs/midi_mapping_dialog.py:46
+msgid "Ride Cymbal 2"
+msgstr ""
+
+#: src/dialogs/midi_mapping_dialog.py:47
+msgid "Hi Bongo"
+msgstr ""
+
+#: src/dialogs/midi_mapping_dialog.py:48
+msgid "Low Bongo"
+msgstr ""
+
+#: src/dialogs/midi_mapping_dialog.py:49
+msgid "Mute Hi Conga"
+msgstr ""
+
+#: src/dialogs/midi_mapping_dialog.py:50
+msgid "Open Hi Conga"
+msgstr ""
+
+#: src/dialogs/midi_mapping_dialog.py:51
+msgid "Low Conga"
+msgstr ""
+
+#: src/dialogs/midi_mapping_dialog.py:52
+msgid "High Timbale"
+msgstr ""
+
+#: src/dialogs/midi_mapping_dialog.py:53
+msgid "Low Timbale"
+msgstr ""
+
+#: src/dialogs/midi_mapping_dialog.py:54
+msgid "High Agogo"
+msgstr ""
+
+#: src/dialogs/midi_mapping_dialog.py:55
+msgid "Low Agogo"
+msgstr ""
+
+#: src/dialogs/midi_mapping_dialog.py:56
+msgid "Cabasa"
+msgstr ""
+
+#: src/dialogs/midi_mapping_dialog.py:57
+msgid "Maracas"
+msgstr ""
+
+#: src/dialogs/midi_mapping_dialog.py:58
+msgid "Short Whistle"
+msgstr ""
+
+#: src/dialogs/midi_mapping_dialog.py:59
+msgid "Long Whistle"
+msgstr ""
+
+#: src/dialogs/midi_mapping_dialog.py:60
+#, fuzzy
+#| msgid "Export Audio"
+msgid "Short Guiro"
+msgstr "Exportar áudio"
+
+#: src/dialogs/midi_mapping_dialog.py:61
+msgid "Long Guiro"
+msgstr ""
+
+#: src/dialogs/midi_mapping_dialog.py:62
+msgid "Claves"
+msgstr ""
+
+#: src/dialogs/midi_mapping_dialog.py:63
+msgid "Hi Wood Block"
+msgstr ""
+
+#: src/dialogs/midi_mapping_dialog.py:64
+msgid "Low Wood Block"
+msgstr ""
+
+#: src/dialogs/midi_mapping_dialog.py:65
+msgid "Mute Cuica"
+msgstr "Silenciar cuíca"
+
+#: src/dialogs/midi_mapping_dialog.py:66
+msgid "Open Cuica"
+msgstr "Abrir cuíca"
+
+#: src/dialogs/midi_mapping_dialog.py:67
+msgid "Mute Triangle"
+msgstr "Silenciar triângulo"
+
+#: src/dialogs/midi_mapping_dialog.py:68
+msgid "Open Triangle"
+msgstr "Abrir triângulo"
+
+#: src/dialogs/midi_mapping_dialog.py:78 src/ui/drum_grid_builder.py:342
+msgid "MIDI Mapping"
+msgstr "Mapeamento MIDI"
+
+#. Group 1: Note Assignment
+#: src/dialogs/midi_mapping_dialog.py:108
+msgid "Note Assignment"
+msgstr "Atribuição de notas"
+
+#: src/dialogs/midi_mapping_dialog.py:111
+#, python-brace-format
+msgid ""
+"Assign a MIDI note for '{}'. This ensures correct playback when exporting."
+msgstr ""
+"Atribuindo uma nota MIDI para {}'. Isto assegura a reprodução atual quando "
+"estiver exportando."
+
+#. Action Row for Note
+#: src/dialogs/midi_mapping_dialog.py:118
+msgid "MIDI Note"
+msgstr "Nota MIDI"
+
+#: src/dialogs/midi_mapping_dialog.py:119
+msgid "The note number to trigger"
+msgstr "O número da nota para acionar"
+
+#. Group 2: Standard Instruments
+#: src/dialogs/midi_mapping_dialog.py:137
+msgid "Standard Instruments"
+msgstr "Instrumentos padrões"
+
+#: src/dialogs/midi_mapping_dialog.py:139
+msgid "Select a General MIDI instrument to automatically set the note."
+msgstr ""
+"Selecione um instrumento MIDI geral para definir a nota automaticamente."
+
+#: src/dialogs/midi_mapping_dialog.py:143
+msgid "Instrument Preset"
+msgstr "Predefinição do instrumento"
+
+#: src/dialogs/midi_mapping_dialog.py:186
+msgid "Save"
+msgstr "Salvar"
+
+#: src/dialogs/midi_mapping_dialog.py:229
+msgid "Custom Note"
+msgstr "Nota personalizada"
+
+#: src/handlers/drag_drop_handler.py:299
+msgid "Sound replaced"
+msgstr "Som substituído"
+
+#: src/handlers/drag_drop_handler.py:302
+msgid "Failed to replace sound"
+msgstr "Falha ao substituir som"
+
+#: src/handlers/drag_drop_handler.py:312
+msgid "Not a supported audio file"
+msgstr "Arquivo de áudio não é suportado"
+
+#: src/handlers/drag_drop_handler.py:320
+msgid "File not found"
+msgstr "Arquivo não encontrado"
+
+#: src/handlers/drag_drop_handler.py:325
+msgid "Selected item is not a file"
+msgstr "Item selecionado não é um arquivo"
+
+#: src/handlers/drag_drop_handler.py:332
+#, python-brace-format
+msgid "File too large: {:.1f}MB (max 50MB)"
+msgstr "Arquivo muito grande: {:.1f}MB (max 50MB)"
+
+#: src/handlers/drag_drop_handler.py:362
+msgid "No valid audio files found"
+msgstr "Nenhum arquivo de áudio válido encontrado"
+
+#: src/handlers/drag_drop_handler.py:402
+#, python-brace-format
+msgid "Error processing file: {}"
+msgstr "Erro ao processar arquivo: {}"
+
+#: src/handlers/drag_drop_handler.py:433
+#, python-brace-format
+msgid "Added {} drum part, {} files skipped"
+msgstr "Adicionada {} parte de bateria, {} arquivos ignorados"
+
+#: src/handlers/drag_drop_handler.py:439
+#, python-brace-format
+msgid "Added {} drum parts, {} files skipped"
+msgstr "Adicionadas {} partes de bateria, {} arquivos ignorados"
+
+#: src/handlers/drag_drop_handler.py:444
+#, python-brace-format
+msgid "Added {} drum parts"
+msgstr "Adicionadas {} partes de bateria"
+
+#. Only show skipped message if no replacement happened
+#: src/handlers/drag_drop_handler.py:447
+#, python-brace-format
+msgid "{} files skipped"
+msgstr "{} arquivos ignorados"
+
+#: src/handlers/file_dialog_handler.py:52
+msgid "Default Patterns"
+msgstr "Padrões pré-definidos"
+
+#: src/handlers/file_dialog_handler.py:92
+#: src/handlers/file_dialog_handler.py:171
 msgid "MIDI files"
 msgstr "Arquivos MIDI"
 
-#: src/handlers/file_dialog_handler.py:115
+#: src/handlers/file_dialog_handler.py:98
 msgid "Open MIDI File"
 msgstr "Abrir arquivo MIDI"
 
-#: src/handlers/file_dialog_handler.py:185
+#: src/handlers/file_dialog_handler.py:127
+msgid "Failed to open file"
+msgstr "Falha ao abrir arquivo"
+
+#: src/handlers/file_dialog_handler.py:165
+msgid "Failed to load pattern"
+msgstr "Falhou ao carregar padrão"
+
+#: src/handlers/file_dialog_handler.py:179
 msgid "Save Sequence"
 msgstr "Salvar sequência"
 
-#: src/utils/export_progress.py:68
-msgid "Preparing..."
-msgstr "Preparando..."
+#: src/handlers/file_dialog_handler.py:205
+msgid "Add Audio Samples"
+msgstr "Adicionar amostras de áudio"
 
-#: src/utils/export_progress.py:69
-msgid "Initializing..."
-msgstr "Inicializando..."
+#: src/handlers/file_dialog_handler.py:227
+msgid "Audio files"
+msgstr "Arquivos de áudio"
 
-#: src/utils/export_progress.py:71
-msgid "Rendering audio..."
-msgstr "Renderizando áudio..."
-
-#: src/utils/export_progress.py:72
-msgid "Processing beats..."
-msgstr "Processando batidas..."
-
-#: src/utils/export_progress.py:74
-msgid "Saving file..."
-msgstr "Guardando o arquivo..."
-
-#: src/utils/export_progress.py:75
-msgid "Writing to disk..."
-msgstr "Escrevendo no disco..."
+#: src/utils/export_progress.py:76
+msgid "Preparing…"
+msgstr "Preparando…"
 
 #: src/utils/export_progress.py:77
-msgid "Exporting..."
-msgstr "Exportando..."
+msgid "Initializing…"
+msgstr "Inicializando…"
 
-#: src/utils/export_progress.py:78
-msgid "Processing..."
-msgstr "Processando..."
+#: src/utils/export_progress.py:79
+msgid "Rendering audio…"
+msgstr "Renderizando áudio…"
+
+#: src/utils/export_progress.py:80
+msgid "Processing beats…"
+msgstr "Processando batidas…"
+
+#: src/utils/export_progress.py:82
+msgid "Saving file…"
+msgstr "Salvando arquivo…"
+
+#: src/utils/export_progress.py:83
+msgid "Writing to disk…"
+msgstr "Escrevendo no disco…"
+
+#: src/utils/export_progress.py:85
+msgid "Exporting…"
+msgstr "Exportando…"
+
+#: src/utils/export_progress.py:86
+msgid "Processing…"
+msgstr "Processando…"
+
+#: src/utils/name_utils.py:36
+msgid "Custom Sound"
+msgstr "Som personalizado"
+
+#: src/ui/drum_grid_builder.py:327
+msgid "Preview"
+msgstr "Pré-visualizar"
+
+#: src/ui/drum_grid_builder.py:329
+msgid "Replace…"
+msgstr "Substituir…"
+
+#: src/ui/drum_grid_builder.py:332
+msgid "Replace with new sound"
+msgstr "Substituir com novo som"
+
+#: src/ui/drum_grid_builder.py:335
+msgid "Remove"
+msgstr "Remover"
+
+#: src/ui/drum_grid_builder.py:338
+msgid "At least one drum part must remain"
+msgstr "Pelo menos uma parte de bateria deve permanecer"
+
+#: src/ui/drum_grid_builder.py:345
+msgid "Configure MIDI note for export"
+msgstr "Configure as notas MIDI para exportar"
+
+#: src/ui/drum_grid_builder.py:402
+msgid "MIDI note updated"
+msgstr "Nota MIDI atualizada"
+
+#: src/ui/drum_grid_builder.py:410
+msgid "Select New Sound"
+msgstr "Selecionar novo som"
+
+#: src/ui/drum_grid_builder.py:424
+#, python-brace-format
+msgid "Removed drum part: {}"
+msgstr "Parte de bateria removida: {}"
+
+#: src/ui/drum_grid_builder.py:429
+msgid "Failed to remove drum part"
+msgstr "Falha ao remover parte de bateria"
 
 #. Update tooltip and accessibility with current BPM
-#: src/window.py:198
+#: src/window.py:220
+#, python-brace-format
 msgid "{} Beats per Minute (BPM)"
 msgstr "{} batidas por minuto (BPM)"
 
 #. Update button tooltip to show current volume level
-#: src/window.py:207
+#: src/window.py:229
+#, python-brace-format
 msgid "{:.0f}% Volume"
 msgstr "{:.0f}% volume"
 
-#: src/window.py:222 src/window.ui:170
+#: src/window.py:262 src/window.ui:173
 msgid "Play"
 msgstr "Reproduz"
 
-#: src/window.py:226
+#: src/window.py:266
 msgid "Pause"
 msgstr "Pausa"
 
-#: src/window.py:264 src/window.ui:52
+#: src/window.py:313
 msgid "Open"
 msgstr "Abrir"
 
+#: src/window.py:331
+#, python-brace-format
+msgid "Added: {}"
+msgstr "Adicionado: {}"
+
+#: src/window.py:346
+msgid "Failed to add custom sound"
+msgstr "Falhou ao adicionar som customizado"
+
+#: src/window.py:353
+#, python-brace-format
+msgid "Replaced drum with: {}"
+msgstr "Repor bateria por: {}"
+
+#: src/window.py:361
+msgid "Failed to replace drum sound"
+msgstr "Falhou ao repor o som de bateria"
+
+#: src/window.ui:52
+msgid "Open…"
+msgstr "Abrir…"
+
 #: src/window.ui:54
-msgid "Open Preset"
-msgstr "Abrir predefinição"
+msgid "Open Pattern"
+msgstr "Abrir padrão"
 
 #: src/window.ui:57
 msgctxt "accessibility"
-msgid "Open Preset"
-msgstr "Abrir predefinição"
+msgid "Open Pattern"
+msgstr "Abrir padrão"
 
 #: src/window.ui:58
-msgid "Open Saved Drum Pattern Preset"
-msgstr "Abrir predefinição padrão de bateria salva"
+msgid "Open Saved Drum Pattern"
+msgstr "Abrir padrão de bateria salva"
 
 #: src/window.ui:76
 msgid "Main Menu"
@@ -268,152 +750,159 @@ msgstr "Menu principal"
 msgid "Access Keyboard Shortcuts and Application Information"
 msgstr "Acesse atalhos de teclado e informações do aplicativo"
 
-#: src/window.ui:86 src/gtk/audio-export-dialog.blp:6
-#: src/gtk/audio-export-dialog.blp:96
-msgid "Export Audio"
-msgstr "Exportar áudio"
+#: src/window.ui:86
+msgid "Export Audio…"
+msgstr "Exportar áudio…"
 
-#: src/window.ui:88
+#: src/window.ui:91
 msgctxt "accessibility"
-msgid "Export Audio"
-msgstr "Exportar áudio"
+msgid "Export Audio…"
+msgstr "Exportar áudio…"
 
-#: src/window.ui:89
+#: src/window.ui:92
 msgid "Export Current Drum Pattern as Audio File"
 msgstr "Exporta o atual padrão de bateria como um arquivo de áudio"
 
-#: src/window.ui:134
+#: src/window.ui:137
 msgid "BPM"
 msgstr "BPM"
 
-#: src/window.ui:139 src/window.ui:143
+#: src/window.ui:142 src/window.ui:146
 msgid "Adjust Tempo In Beats per Minute (BPM)"
 msgstr "Ajusta o tempo em batidas por minuto (BPM)"
 
-#: src/window.ui:142
+#: src/window.ui:145
 msgid "Tempo"
 msgstr "Tempo"
 
-#: src/window.ui:184
+#: src/window.ui:187
 msgid "Adjust Volume"
 msgstr "Ajusta o volume"
 
-#: src/window.ui:207
-msgid "Reset"
-msgstr "Reiniciar"
+#: src/window.ui:210
+msgid "Clear"
+msgstr "Limpar"
 
-#: src/window.ui:208
-msgid "Reset the Drum Sequence"
-msgstr "Reinicia a sequência de bateria"
+#: src/window.ui:211
+msgid "Clear the Drum Pattern"
+msgstr "Limpar o padrão de bateria"
 
-#: src/window.ui:223
-msgid "_Save Pattern"
-msgstr "_Salvar padrão"
+#: src/window.ui:226
+msgid "_Add Samples…"
+msgstr "_Adicionar amostras…"
 
-#: src/window.ui:229
+#: src/window.ui:230
+msgid "_Save Pattern…"
+msgstr "_Salvar padrão…"
+
+#: src/window.ui:236
+msgid "_Reset to Defaults"
+msgstr "_Restaurar padrões"
+
+#: src/window.ui:242
 msgid "_Keyboard Shortcuts"
 msgstr "Atalhos de _teclado"
 
-#: src/window.ui:233
+#: src/window.ui:246
 msgid "_About Drum Machine"
 msgstr "_Sobre o Drum Machine"
 
-#: src/gtk/help-overlay.blp:11
+#: src/gtk/shortcuts-dialog.blp:6
 msgctxt "shortcut window"
 msgid "General"
 msgstr "Geral"
 
-#: src/gtk/help-overlay.blp:14
+#: src/gtk/shortcuts-dialog.blp:9
 msgctxt "shortcut window"
 msgid "Show Shortcuts"
 msgstr "Mostra os atalhos"
 
-#: src/gtk/help-overlay.blp:19
+#: src/gtk/shortcuts-dialog.blp:14
 msgctxt "shortcut window"
 msgid "Quit"
 msgstr "Sai"
 
-#: src/gtk/help-overlay.blp:26
+#: src/gtk/shortcuts-dialog.blp:20
 msgctxt "shortcut window"
-msgid "Playback Controls"
-msgstr "Controles de reprodução"
+msgid "Playback"
+msgstr "Reproduz"
 
-#: src/gtk/help-overlay.blp:29
+#: src/gtk/shortcuts-dialog.blp:23
 msgctxt "shortcut window"
 msgid "Play/Pause"
 msgstr "Reproduzir/Pausar"
 
-#: src/gtk/help-overlay.blp:35
+#: src/gtk/shortcuts-dialog.blp:28
 msgctxt "shortcut window"
 msgid "Clear All"
 msgstr "Limpa tudo"
 
-#: src/gtk/help-overlay.blp:42
+#: src/gtk/shortcuts-dialog.blp:34
 msgctxt "shortcut window"
-msgid "BPM & Volume Controls"
-msgstr "Controles de BPM e volume"
+msgid "BPM & Volume"
+msgstr "BPM e volume"
 
-#: src/gtk/help-overlay.blp:45
+#: src/gtk/shortcuts-dialog.blp:37
 msgctxt "shortcut window"
 msgid "Increase BPM"
 msgstr "Aumenta o BPM"
 
-#: src/gtk/help-overlay.blp:51
+#: src/gtk/shortcuts-dialog.blp:42
 msgctxt "shortcut window"
 msgid "Decrease BPM"
 msgstr "Diminui o BPM"
 
-#: src/gtk/help-overlay.blp:57
+#: src/gtk/shortcuts-dialog.blp:47
 msgctxt "shortcut window"
 msgid "Increase Volume"
 msgstr "Aumenta o volume"
 
-#: src/gtk/help-overlay.blp:63
+#: src/gtk/shortcuts-dialog.blp:52
 msgctxt "shortcut window"
 msgid "Decrease Volume"
 msgstr "Diminui o volume"
 
-#: src/gtk/help-overlay.blp:69
+#: src/gtk/shortcuts-dialog.blp:57
 msgctxt "shortcut window"
 msgid "Mute"
 msgstr "Mudo"
 
-#: src/gtk/help-overlay.blp:76
+#: src/gtk/shortcuts-dialog.blp:63
 msgctxt "shortcut window"
-msgid "Preset Management"
-msgstr "Gerenciamento de predefinições"
+msgid "Pattern"
+msgstr "Padrão"
 
-#: src/gtk/help-overlay.blp:79
+#: src/gtk/shortcuts-dialog.blp:66
 msgctxt "shortcut window"
-msgid "Load Preset"
-msgstr "Carrega a predefinição"
+msgid "Load Pattern"
+msgstr "Carregar padrão"
 
-#: src/gtk/help-overlay.blp:85
+#: src/gtk/shortcuts-dialog.blp:71
 msgctxt "shortcut window"
-msgid "Save Preset"
-msgstr "Salva a predefinição"
+msgid "Save Pattern"
+msgstr "Salvar padrão"
 
-#: src/gtk/help-overlay.blp:91
+#: src/gtk/shortcuts-dialog.blp:76
 msgctxt "shortcut window"
 msgid "Export Audio"
 msgstr "Exporta áudio"
 
-#: src/gtk/help-overlay.blp:98
+#: src/gtk/shortcuts-dialog.blp:82
 msgctxt "shortcut window"
 msgid "Navigation"
 msgstr "Navegação"
 
-#: src/gtk/help-overlay.blp:101
+#: src/gtk/shortcuts-dialog.blp:85
 msgctxt "shortcut window"
 msgid "Go to Instrument"
 msgstr "Vai para o instrumento"
 
-#: src/gtk/help-overlay.blp:107
+#: src/gtk/shortcuts-dialog.blp:90
 msgctxt "shortcut window"
 msgid "Previous Page"
 msgstr "Página anterior"
 
-#: src/gtk/help-overlay.blp:113
+#: src/gtk/shortcuts-dialog.blp:95
 msgctxt "shortcut window"
 msgid "Next Page"
 msgstr "Próxima página"
@@ -424,14 +913,14 @@ msgstr "Salvar alterações?"
 
 #: src/gtk/save-changes-dialog.blp:6
 msgid ""
-"Current preset contains unsaved changes. Changes which are not saved will be "
-"permanently lost."
+"Current pattern contains unsaved changes. Changes which are not saved will "
+"be permanently lost."
 msgstr ""
-"A predefinição atual contém alterações não salvas. As alterações que não "
-"forem salvas serão perdidas permanentemente."
+"O padrão atual contém alterações não salvas. As alterações que não forem "
+"salvas serão perdidas permanentemente."
 
 #. Translators: Cancel the operation
-#: src/gtk/save-changes-dialog.blp:14
+#: src/gtk/save-changes-dialog.blp:14 src/gtk/reset-defaults-dialog.blp:13
 msgid "_Cancel"
 msgstr "_Cancelar"
 
@@ -445,47 +934,98 @@ msgstr "_Descartar"
 msgid "_Save"
 msgstr "_Salvar"
 
-#: src/gtk/audio-export-dialog.blp:39
+#: src/gtk/audio-export-dialog.blp:6 src/gtk/audio-export-dialog.blp:101
+msgid "Export Audio"
+msgstr "Exportar áudio"
+
+#: src/gtk/audio-export-dialog.blp:44
 msgid "Audio Format"
 msgstr "Formato de áudio"
 
-#: src/gtk/audio-export-dialog.blp:45
+#: src/gtk/audio-export-dialog.blp:50
 msgid "Repeat Count"
 msgstr "Contagem de repetições"
 
-#: src/gtk/audio-export-dialog.blp:46
+#: src/gtk/audio-export-dialog.blp:51
 msgid "How many times to repeat the pattern"
 msgstr "Quantas vezes para se repetir o padrão"
 
-#: src/gtk/audio-export-dialog.blp:59
+#: src/gtk/audio-export-dialog.blp:64
 msgid "Metadata"
 msgstr "Metadados"
 
-#: src/gtk/audio-export-dialog.blp:62
+#: src/gtk/audio-export-dialog.blp:67
 msgid "Artist Name"
 msgstr "Nome do artista"
 
-#: src/gtk/audio-export-dialog.blp:67
+#: src/gtk/audio-export-dialog.blp:72
 msgid "Song Name"
 msgstr "Nome da música"
 
-#: src/gtk/audio-export-dialog.blp:72
+#: src/gtk/audio-export-dialog.blp:77
 msgid "Cover Art"
 msgstr "Arte da capa"
 
-#: src/gtk/audio-export-dialog.blp:76
-msgid "Choose File"
-msgstr "Escolher arquivo"
+#: src/gtk/audio-export-dialog.blp:81
+msgid "Choose File…"
+msgstr "Escolher arquivo…"
 
-#: src/gtk/audio-export-dialog.blp:105
+#: src/gtk/audio-export-dialog.blp:110
 msgid "Cancel Export"
 msgstr "Cancelar exportação"
 
+#: src/gtk/reset-defaults-dialog.blp:5
+msgid "Reset to Defaults?"
+msgstr "Redefinir para os padrões?"
+
+#: src/gtk/reset-defaults-dialog.blp:6
+msgid ""
+"This will clear the current pattern and restore all samples, BPM, and volume "
+"to their default values. This action cannot be undone."
+msgstr ""
+"Isto removerá os padrões atuais e restaurará todas as amostras, BPM, e "
+"volume para seus valores iniciais. Esta ação não pode ser desfeita."
+
+#. Translators: Reset to defaults
+#: src/gtk/reset-defaults-dialog.blp:14
+msgid "_Reset"
+msgstr "_Redefinir"
+
+#~ msgid "Please create a drum pattern before exporting audio."
+#~ msgstr "Favor criar um padrão de bateria antes de exportar o áudio."
+
+#~ msgid "_OK"
+#~ msgstr "_OK"
+
+#~ msgctxt "accessibility"
+#~ msgid "Open Preset"
+#~ msgstr "Abrir predefinição"
+
+#~ msgctxt "accessibility"
+#~ msgid "Export Audio"
+#~ msgstr "Exportar áudio"
+
+#~ msgid "Reset the Drum Sequence"
+#~ msgstr "Reinicia a sequência de bateria"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Playback Controls"
+#~ msgstr "Controles de reprodução"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Preset Management"
+#~ msgstr "Gerenciamento de predefinições"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Load Preset"
+#~ msgstr "Carrega a predefinição"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Save Preset"
+#~ msgstr "Salva a predefinição"
+
 #~ msgid "Export Settings"
 #~ msgstr "Exportar configurações"
-
-#~ msgid "Configure your audio export options"
-#~ msgstr "Configure as opções de exportação de áudio"
 
 #~ msgid "Select the output audio format"
 #~ msgstr "Selecionar o formato de áudio da saída"
@@ -495,10 +1035,6 @@ msgstr "Cancelar exportação"
 
 #~ msgid "Select an image file for the cover art"
 #~ msgstr "Selecionar um arquivo de imagem para a arte da capa"
-
-#~ msgctxt "accessibility"
-#~ msgid "Save Drum Pattern"
-#~ msgstr "Salvar padrão de bateria"
 
 #~ msgid "drum"
 #~ msgstr "bateria"
@@ -514,9 +1050,6 @@ msgstr "Cancelar exportação"
 
 #~ msgid "beats"
 #~ msgstr "batidas"
-
-#~ msgid "Revisto"
-#~ msgstr "Revisão"
 
 #~ msgid ""
 #~ "This release of Drum Machine 1.3.1 brings significant UI and "
