@@ -3,17 +3,17 @@
 # This file is distributed under the same license as the drum-machine package.
 # Tiago Lucas FLach <tiagolucas9830@gmail.com>, 2025.
 # Rafael Fontenelle <rafaelff@gnome.org>, 2025.
-# Álvaro Burns <>, 2025.
 # Mateus Cruzatto Ramos <cruzatto@proton.me>, 2026.
 # Juliano de Souza Camargo <julianosc@pm.me>, 2025-2026.
+# Álvaro Burns <(null)>, 2025-2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: drum-machine\n"
 "Report-Msgid-Bugs-To: https://github.com/revisto/drum-machine/issues\n"
 "POT-Creation-Date: 2026-10-21 04:25+0000\n"
-"PO-Revision-Date: 2026-12-06 09:29-0300\n"
-"Last-Translator: Juliano de Souza Camargo <julianosc@pm.me>\n"
+"PO-Revision-Date: 2026-12-09 20:22-0300\n"
+"Last-Translator: Álvaro Burns <\n"
 "Language-Team: Brazilian Portuguese <https://br.gnome.org/traducao/>\n"
 "Language: pt_BR\n"
 "MIME-Version: 1.0\n"
@@ -141,67 +141,67 @@ msgstr ""
 
 #: src/config/constants.py:25
 msgid "kick"
-msgstr ""
+msgstr "bumbo"
 
 #: src/config/constants.py:26
 msgid "kick-2"
-msgstr ""
+msgstr "bumbo-2"
 
 #: src/config/constants.py:27
 msgid "kick-3"
-msgstr ""
+msgstr "bumbo-3"
 
 #: src/config/constants.py:28
 msgid "snare"
-msgstr ""
+msgstr "caixa"
 
 #: src/config/constants.py:29
 msgid "snare-2"
-msgstr ""
+msgstr "caixa-2"
 
 #: src/config/constants.py:30
 msgid "hihat"
-msgstr ""
+msgstr "chimbal"
 
 #: src/config/constants.py:31
 msgid "hihat-2"
-msgstr ""
+msgstr "chimbal-2"
 
 #: src/config/constants.py:32
 msgid "clap"
-msgstr ""
+msgstr "palma"
 
 #: src/config/constants.py:33
 msgid "tom"
-msgstr ""
+msgstr "tom"
 
 #: src/config/constants.py:34
 msgid "crash"
-msgstr ""
+msgstr "prato de ataque"
 
 #: src/config/constants.py:39
 msgid "Shoot"
-msgstr ""
+msgstr "Tiro"
 
 #: src/config/constants.py:40
 msgid "Maybe Rock"
-msgstr ""
+msgstr "Talvez rock"
 
 #: src/config/constants.py:41
 msgid "Boom Boom"
-msgstr ""
+msgstr "Boom Boom"
 
 #: src/config/constants.py:42
 msgid "Night"
-msgstr ""
+msgstr "Noite"
 
 #: src/config/constants.py:43
 msgid "Slow"
-msgstr ""
+msgstr "Lento"
 
 #: src/config/constants.py:44
 msgid "Chill"
-msgstr ""
+msgstr "Tranquilo"
 
 #: src/config/export_formats.py:44
 msgid "MP3 files"
@@ -297,157 +297,155 @@ msgstr "Bater palmas"
 
 #: src/dialogs/midi_mapping_dialog.py:27
 msgid "Electric Snare"
-msgstr ""
+msgstr "Caixa eletrônica"
 
 #: src/dialogs/midi_mapping_dialog.py:28
 msgid "Low Floor Tom"
-msgstr ""
+msgstr "Surdo grave"
 
 #: src/dialogs/midi_mapping_dialog.py:29
 msgid "Closed Hi Hat"
-msgstr ""
+msgstr "Chimbal fechado"
 
 #: src/dialogs/midi_mapping_dialog.py:30
 msgid "High Floor Tom"
-msgstr ""
+msgstr "Surdo agudo"
 
 #: src/dialogs/midi_mapping_dialog.py:31
 msgid "Pedal Hi Hat"
-msgstr ""
+msgstr "Pedal de chimbal"
 
 #: src/dialogs/midi_mapping_dialog.py:32
 msgid "Low Tom"
-msgstr ""
+msgstr "Tom grave"
 
 #: src/dialogs/midi_mapping_dialog.py:33
 msgid "Open Hi Hat"
-msgstr ""
+msgstr "Chimbal aberto"
 
 #: src/dialogs/midi_mapping_dialog.py:34
 msgid "Low-Mid Tom"
-msgstr ""
+msgstr "Tom médio grave"
 
 #: src/dialogs/midi_mapping_dialog.py:35
 msgid "Hi-Mid Tom"
-msgstr ""
+msgstr "Tom médio agudo"
 
 #: src/dialogs/midi_mapping_dialog.py:36
 msgid "Crash Cymbal 1"
-msgstr ""
+msgstr "Prato de ataque 1"
 
 #: src/dialogs/midi_mapping_dialog.py:37
 msgid "High Tom"
-msgstr ""
+msgstr "Tom agudo"
 
 #: src/dialogs/midi_mapping_dialog.py:38
 msgid "Ride Cymbal 1"
-msgstr ""
+msgstr "Prato de condução 1"
 
 #: src/dialogs/midi_mapping_dialog.py:39
 msgid "Chinese Cymbal"
-msgstr ""
+msgstr "Prato chinês"
 
 #: src/dialogs/midi_mapping_dialog.py:40
 msgid "Ride Bell"
-msgstr ""
+msgstr "Cúpula do prato de condução"
 
 #: src/dialogs/midi_mapping_dialog.py:41
 msgid "Tambourine"
-msgstr ""
+msgstr "Pandeiro"
 
 #: src/dialogs/midi_mapping_dialog.py:42
 msgid "Splash Cymbal"
-msgstr ""
+msgstr "Prato splash"
 
 #: src/dialogs/midi_mapping_dialog.py:43
 msgid "Cowbell"
-msgstr ""
+msgstr "Cowbell"
 
 #: src/dialogs/midi_mapping_dialog.py:44
 msgid "Crash Cymbal 2"
-msgstr ""
+msgstr "Prato de ataque 2"
 
 #: src/dialogs/midi_mapping_dialog.py:45
 msgid "Vibraslap"
-msgstr ""
+msgstr "Vibraslap"
 
 #: src/dialogs/midi_mapping_dialog.py:46
 msgid "Ride Cymbal 2"
-msgstr ""
+msgstr "Prato de condução 2"
 
 #: src/dialogs/midi_mapping_dialog.py:47
 msgid "Hi Bongo"
-msgstr ""
+msgstr "Bongô agudo"
 
 #: src/dialogs/midi_mapping_dialog.py:48
 msgid "Low Bongo"
-msgstr ""
+msgstr "Bongô grave"
 
 #: src/dialogs/midi_mapping_dialog.py:49
 msgid "Mute Hi Conga"
-msgstr ""
+msgstr "Silenciar atabaque agudo"
 
 #: src/dialogs/midi_mapping_dialog.py:50
 msgid "Open Hi Conga"
-msgstr ""
+msgstr "Abrir atabaque agudo"
 
 #: src/dialogs/midi_mapping_dialog.py:51
 msgid "Low Conga"
-msgstr ""
+msgstr "Atabaque grave"
 
 #: src/dialogs/midi_mapping_dialog.py:52
 msgid "High Timbale"
-msgstr ""
+msgstr "Timbale agudo"
 
 #: src/dialogs/midi_mapping_dialog.py:53
 msgid "Low Timbale"
-msgstr ""
+msgstr "Timbale grave"
 
 #: src/dialogs/midi_mapping_dialog.py:54
 msgid "High Agogo"
-msgstr ""
+msgstr "Agogô agudo"
 
 #: src/dialogs/midi_mapping_dialog.py:55
 msgid "Low Agogo"
-msgstr ""
+msgstr "Agogô grave"
 
 #: src/dialogs/midi_mapping_dialog.py:56
 msgid "Cabasa"
-msgstr ""
+msgstr "Cabasa"
 
 #: src/dialogs/midi_mapping_dialog.py:57
 msgid "Maracas"
-msgstr ""
+msgstr "Maracas"
 
 #: src/dialogs/midi_mapping_dialog.py:58
 msgid "Short Whistle"
-msgstr ""
+msgstr "Assovio curto"
 
 #: src/dialogs/midi_mapping_dialog.py:59
 msgid "Long Whistle"
-msgstr ""
+msgstr "Assovio longo"
 
 #: src/dialogs/midi_mapping_dialog.py:60
-#, fuzzy
-#| msgid "Export Audio"
 msgid "Short Guiro"
-msgstr "Exportar áudio"
+msgstr "Guiro curto"
 
 #: src/dialogs/midi_mapping_dialog.py:61
 msgid "Long Guiro"
-msgstr ""
+msgstr "Guiro longo"
 
 #: src/dialogs/midi_mapping_dialog.py:62
 msgid "Claves"
-msgstr ""
+msgstr "Claves"
 
 #: src/dialogs/midi_mapping_dialog.py:63
 msgid "Hi Wood Block"
-msgstr ""
+msgstr "Bloco de madeira agudo"
 
 #: src/dialogs/midi_mapping_dialog.py:64
 msgid "Low Wood Block"
-msgstr ""
+msgstr "Bloco de madeira grave"
 
 #: src/dialogs/midi_mapping_dialog.py:65
 msgid "Mute Cuica"
