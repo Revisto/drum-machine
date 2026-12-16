@@ -212,6 +212,19 @@ class DrumMachineWindow(Adw.ApplicationWindow):
         # Mark as unsaved when toggles change
         self.save_changes_service.mark_unsaved_changes(True)
 
+    def on_toggle_clicked(
+        self, toggle_button: Gtk.ToggleButton, part: str, index: int
+    ) -> None:
+        # "clicked" is only emitted on user interaction, not on set_active()
+        self._preview_if_activated(toggle_button, part)
+
+    def _preview_if_activated(
+        self, toggle_button: Gtk.ToggleButton, part: str
+    ) -> None:
+        """Play the drum sound when a toggle is switched on while stopped"""
+        if toggle_button.get_active() and not self.drum_machine_service.playing:
+            self.drum_machine_service.preview_drum_part(part)
+
     def on_bpm_changed(self, spin_button: Gtk.SpinButton) -> None:
         value = spin_button.get_value()
         self.drum_machine_service.set_bpm(value)
@@ -276,9 +289,11 @@ class DrumMachineWindow(Adw.ApplicationWindow):
         x: float,
         y: float,
         toggle_button: Gtk.ToggleButton,
+        part: str,
     ) -> None:
         toggle_button.set_active(not toggle_button.props.active)
         toggle_button.emit("toggled")
+        self._preview_if_activated(toggle_button, part)
 
     def _on_close_request(self, *args) -> bool:
         self.action_handler.on_quit_action(None, None)
