@@ -26,6 +26,7 @@ gi.require_version("Gio", "2.0")
 gi.require_version("Adw", "1")
 from gi.repository import Gio
 from ..dialogs.reset_defaults_dialog import ResetDefaultsDialog
+from ..utils.shortcuts import platform_accels
 
 
 class WindowActionHandler:
@@ -39,7 +40,15 @@ class WindowActionHandler:
         actions = [
             ("open_menu", self.on_open_menu_action, ["F10"]),
             ("play_pause", self.handle_play_pause_action, ["space"]),
-            ("clear_toggles", self.handle_clear_action, ["<primary>Delete"]),
+            # Depending on the platform, either key is the more natural
+            # binding: Delete on most PC keyboards, BackSpace on Macs,
+            # where the "delete" key sends BackSpace and most keyboards
+            # lack a forward-delete key.
+            (
+                "clear_toggles",
+                self.handle_clear_action,
+                ["<primary>Delete", "<primary>BackSpace"],
+            ),
             ("increase_bpm", self.increase_bpm_action, ["plus", "equal"]),
             ("decrease_bpm", self.decrease_bpm_action, ["minus"]),
             ("increase_volume", self.increase_volume_action, ["<primary>Up"]),
@@ -68,7 +77,9 @@ class WindowActionHandler:
         action.connect("activate", callback)
         self.window.add_action(action)
         if shortcuts:
-            self.window.application.set_accels_for_action(f"win.{name}", shortcuts)
+            self.window.application.set_accels_for_action(
+                f"win.{name}", platform_accels(shortcuts)
+            )
 
     # Action handlers
     def on_open_menu_action(

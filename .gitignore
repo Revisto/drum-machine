@@ -142,6 +142,7 @@ cython_debug/
 
 # Meson build system
 _build/
+_install/
 build/
 builddir/
 meson-logs/
