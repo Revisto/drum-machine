@@ -1,0 +1,946 @@
+# Azerbaijani translation for drum-machine.
+# Copyright (C) 2026 drum-machine's COPYRIGHT HOLDER
+# This file is distributed under the same license as the drum-machine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# Ramal Rahimov <jhonaluman@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: drum-machine main\n"
+"Report-Msgid-Bugs-To: https://github.com/revisto/drum-machine/issues\n"
+"POT-Creation-Date: 2026-10-21 04:25+0000\n"
+"PO-Revision-Date: 2026-12-26 05:20+0300\n"
+"Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
+"Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
+"Language: az\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: data/io.github.revisto.drum-machine.desktop.in:2 data/io.github.revisto.drum-machine.metainfo.xml.in:6 src/application.py:67 src/window.ui:69
+msgid "Drum Machine"
+msgstr "Zərb maşını"
+
+#. Translators: Search terms to find this application. Do NOT translate or localise the semicolons! The list MUST also end with a semicolon!
+#: data/io.github.revisto.drum-machine.desktop.in:9
+msgid "drum;drums;sequencer;rhythm;music;pattern;beats;percussion;loop;groove;"
+msgstr "zərb;təbil;ritm;musiqi;naxış;drum;drums;sequencer;rhythm;music;pattern;beats;percussion;loop;groove;"
+
+#: data/io.github.revisto.drum-machine.metainfo.xml.in:7
+msgid "Create and play drum beats"
+msgstr "Zərb ritmləri yaradın və oxudun"
+
+#: data/io.github.revisto.drum-machine.metainfo.xml.in:9
+msgid "Drum Machine is a modern and intuitive application for creating, playing, and managing drum patterns. Perfect for musicians, producers, and anyone interested in rhythm creation, this application provides a simple interface for drum pattern programming. Have fun!"
+msgstr "Zərb maşını zərb naxışları yaratmaq, oxutmaq və idarə etmək üçün müasir və asan tətbiqdir. Musiqiçilər, prodüserlər və ritm yaratmaqla maraqlanan hər kəs üçün əla olan bu tətbiq zərb naxışlarını proqramlaşdırmaq üçün sadə interfeys təqdim edir. Əylənin!"
+
+#: data/io.github.revisto.drum-machine.metainfo.xml.in:15
+msgid "Features:"
+msgstr "İmkanlar:"
+
+#: data/io.github.revisto.drum-machine.metainfo.xml.in:17
+msgid "Intuitive grid-based pattern editor with infinite pages"
+msgstr "Sonsuz səhifəli, tor əsaslı asan naxış redaktoru"
+
+#: data/io.github.revisto.drum-machine.metainfo.xml.in:18
+msgid "Custom samples: Add your own drum sounds with MIDI note mapping"
+msgstr "Fərdi nümunələr: MIDI not uyğunlaşdırması ilə öz zərb səslərinizi əlavə edin"
+
+#: data/io.github.revisto.drum-machine.metainfo.xml.in:19
+msgid "Adjustable BPM control"
+msgstr "Tənzimlənən BPM"
+
+#: data/io.github.revisto.drum-machine.metainfo.xml.in:20
+msgid "Volume control for overall mix"
+msgstr "Ümumi səs səviyyəsinin tənzimlənməsi"
+
+#: data/io.github.revisto.drum-machine.metainfo.xml.in:21
+msgid "Save and load patterns"
+msgstr "Naxışları saxlama və yükləmə"
+
+#: data/io.github.revisto.drum-machine.metainfo.xml.in:22
+msgid "Multiple drum sounds including kick, snare, hi-hat, and more"
+msgstr "Kik, sneyr, hay-het və digərləri daxil olmaqla bir çox zərb səsi"
+
+#: data/io.github.revisto.drum-machine.metainfo.xml.in:23
+msgid "Audio and MIDI export with support for WAV, FLAC, Ogg, MP3, and MIDI formats"
+msgstr "WAV, FLAC, Ogg, MP3 və MIDI formatlarını dəstəkləyən səs və MIDI ixracı"
+
+#: data/io.github.revisto.drum-machine.metainfo.xml.in:24
+msgid "Metadata support for embedding artist name, song title, and cover art"
+msgstr "İfaçının adını, mahnının adını və üz qabığını yerləşdirmək üçün metaverilən dəstəyi"
+
+#: data/io.github.revisto.drum-machine.metainfo.xml.in:25
+msgid "Keyboard shortcuts for quick access to all functions"
+msgstr "Bütün funksiyalara tez giriş üçün klaviatura qısayolları"
+
+#: data/io.github.revisto.drum-machine.metainfo.xml.in:34
+msgid "Drum Pattern Loaded in Light Mode"
+msgstr "Açıq rejimdə yüklənmiş zərb naxışı"
+
+#: data/io.github.revisto.drum-machine.metainfo.xml.in:38
+msgid "Drum Pattern Loaded in Dark Mode"
+msgstr "Tünd rejimdə yüklənmiş zərb naxışı"
+
+#: data/io.github.revisto.drum-machine.metainfo.xml.in:49
+msgid "Revisto"
+msgstr "Revisto"
+
+#: src/application.py:74
+msgid "Drum Machine is a modern and intuitive application for creating, playing, and managing drum patterns."
+msgstr "Zərb maşını zərb naxışları yaratmaq, oxutmaq və idarə etmək üçün müasir və asan tətbiqdir."
+
+#: src/application.py:79
+msgid "translator-credits"
+msgstr "Ramal Rahimov <jhonaluman@gmail.com>"
+
+#: src/application.py:84
+msgid "Special thanks"
+msgstr "Xüsusi təşəkkür"
+
+#: src/application.py:87
+msgid "Sounds"
+msgstr "Səslər"
+
+#: src/application.py:88
+#, python-brace-format
+msgid "The drum samples used in this application are from {link}."
+msgstr "Bu tətbiqdə istifadə edilən zərb nümunələrinin mənbəyi: {link}."
+
+#: src/config/constants.py:25
+msgid "kick"
+msgstr "kik"
+
+#: src/config/constants.py:26
+msgid "kick-2"
+msgstr "kik-2"
+
+#: src/config/constants.py:27
+msgid "kick-3"
+msgstr "kik-3"
+
+#: src/config/constants.py:28
+msgid "snare"
+msgstr "sneyr"
+
+#: src/config/constants.py:29
+msgid "snare-2"
+msgstr "sneyr-2"
+
+#: src/config/constants.py:30
+msgid "hihat"
+msgstr "hay-het"
+
+#: src/config/constants.py:31
+msgid "hihat-2"
+msgstr "hay-het-2"
+
+#: src/config/constants.py:32
+msgid "clap"
+msgstr "əl çalma"
+
+#: src/config/constants.py:33
+msgid "tom"
+msgstr "tom"
+
+#: src/config/constants.py:34
+msgid "crash"
+msgstr "kreş"
+
+#: src/config/constants.py:39
+msgid "Shoot"
+msgstr "Shoot"
+
+#: src/config/constants.py:40
+msgid "Maybe Rock"
+msgstr "Maybe Rock"
+
+#: src/config/constants.py:41
+msgid "Boom Boom"
+msgstr "Boom Boom"
+
+#: src/config/constants.py:42
+msgid "Night"
+msgstr "Gecə"
+
+#: src/config/constants.py:43
+msgid "Slow"
+msgstr "Yavaş"
+
+#: src/config/constants.py:44
+msgid "Chill"
+msgstr "Sakit"
+
+#: src/config/export_formats.py:44
+msgid "MP3 files"
+msgstr "MP3 faylları"
+
+#: src/config/export_formats.py:45
+msgid "MP3"
+msgstr "MP3"
+
+#: src/config/export_formats.py:51
+msgid "FLAC files"
+msgstr "FLAC faylları"
+
+#: src/config/export_formats.py:52
+msgid "FLAC (Lossless)"
+msgstr "FLAC (itkisiz)"
+
+#: src/config/export_formats.py:58
+msgid "Ogg files"
+msgstr "Ogg faylları"
+
+#: src/config/export_formats.py:59
+msgid "Ogg Vorbis"
+msgstr "Ogg Vorbis"
+
+#: src/config/export_formats.py:65
+msgid "WAV files"
+msgstr "WAV faylları"
+
+#: src/config/export_formats.py:66
+msgid "WAV (Uncompressed)"
+msgstr "WAV (sıxılmamış)"
+
+#: src/dialogs/audio_export_dialog.py:119
+msgid "Save Audio File"
+msgstr "Səs faylını saxla"
+
+#: src/dialogs/audio_export_dialog.py:148
+#, python-brace-format
+msgid "Part “{}” is Silent"
+msgstr "“{}” hissəsi səssizdir"
+
+#: src/dialogs/audio_export_dialog.py:150
+#, python-brace-format
+msgid "Parts “{}” and “{}” are Silent"
+msgstr "“{}” və “{}” hissələri səssizdir"
+
+#: src/dialogs/audio_export_dialog.py:154
+#, python-brace-format
+msgid "{} Parts are Silent"
+msgstr "{} hissə səssizdir"
+
+#: src/dialogs/audio_export_dialog.py:179
+msgid "Image files"
+msgstr "Şəkil faylları"
+
+#: src/dialogs/audio_export_dialog.py:185
+msgid "Select Cover Art"
+msgstr "Üz qabığı seçin"
+
+#: src/dialogs/audio_export_dialog.py:245
+#, python-brace-format
+msgid "Audio exported to {}"
+msgstr "Səs {} faylına ixrac edildi"
+
+#: src/dialogs/audio_export_dialog.py:251
+msgid "Export failed"
+msgstr "İxrac etmək mümkün olmadı"
+
+#: src/dialogs/audio_export_dialog.py:258
+msgid "Export cancelled successfully"
+msgstr "İxracdan uğurla imtina edildi"
+
+#: src/dialogs/midi_mapping_dialog.py:22
+msgid "Acoustic Bass Drum"
+msgstr "Akustik bas təbil"
+
+#: src/dialogs/midi_mapping_dialog.py:23
+msgid "Bass Drum 1"
+msgstr "Bas təbil 1"
+
+#: src/dialogs/midi_mapping_dialog.py:24
+msgid "Side Stick"
+msgstr "Sayd-stik"
+
+#: src/dialogs/midi_mapping_dialog.py:25
+msgid "Acoustic Snare"
+msgstr "Akustik sneyr"
+
+#: src/dialogs/midi_mapping_dialog.py:26
+msgid "Hand Clap"
+msgstr "Əl çalma"
+
+#: src/dialogs/midi_mapping_dialog.py:27
+msgid "Electric Snare"
+msgstr "Elektrik sneyr"
+
+#: src/dialogs/midi_mapping_dialog.py:28
+msgid "Low Floor Tom"
+msgstr "Alçaq döşəmə tomu"
+
+#: src/dialogs/midi_mapping_dialog.py:29
+msgid "Closed Hi Hat"
+msgstr "Qapalı hay-het"
+
+#: src/dialogs/midi_mapping_dialog.py:30
+msgid "High Floor Tom"
+msgstr "Yüksək döşəmə tomu"
+
+#: src/dialogs/midi_mapping_dialog.py:31
+msgid "Pedal Hi Hat"
+msgstr "Pedallı hay-het"
+
+#: src/dialogs/midi_mapping_dialog.py:32
+msgid "Low Tom"
+msgstr "Alçaq tom"
+
+#: src/dialogs/midi_mapping_dialog.py:33
+msgid "Open Hi Hat"
+msgstr "Açıq hay-het"
+
+#: src/dialogs/midi_mapping_dialog.py:34
+msgid "Low-Mid Tom"
+msgstr "Alçaq-orta tom"
+
+#: src/dialogs/midi_mapping_dialog.py:35
+msgid "Hi-Mid Tom"
+msgstr "Yüksək-orta tom"
+
+#: src/dialogs/midi_mapping_dialog.py:36
+msgid "Crash Cymbal 1"
+msgstr "Kreş sinci 1"
+
+#: src/dialogs/midi_mapping_dialog.py:37
+msgid "High Tom"
+msgstr "Yüksək tom"
+
+#: src/dialogs/midi_mapping_dialog.py:38
+msgid "Ride Cymbal 1"
+msgstr "Rayd sinci 1"
+
+#: src/dialogs/midi_mapping_dialog.py:39
+msgid "Chinese Cymbal"
+msgstr "Çin sinci"
+
+#: src/dialogs/midi_mapping_dialog.py:40
+msgid "Ride Bell"
+msgstr "Rayd zəngi"
+
+#: src/dialogs/midi_mapping_dialog.py:41
+msgid "Tambourine"
+msgstr "Dəf"
+
+#: src/dialogs/midi_mapping_dialog.py:42
+msgid "Splash Cymbal"
+msgstr "Spləş sinci"
+
+#: src/dialogs/midi_mapping_dialog.py:43
+msgid "Cowbell"
+msgstr "Koubel"
+
+#: src/dialogs/midi_mapping_dialog.py:44
+msgid "Crash Cymbal 2"
+msgstr "Kreş sinci 2"
+
+#: src/dialogs/midi_mapping_dialog.py:45
+msgid "Vibraslap"
+msgstr "Vibraslap"
+
+#: src/dialogs/midi_mapping_dialog.py:46
+msgid "Ride Cymbal 2"
+msgstr "Rayd sinci 2"
+
+#: src/dialogs/midi_mapping_dialog.py:47
+msgid "Hi Bongo"
+msgstr "Yüksək bonqo"
+
+#: src/dialogs/midi_mapping_dialog.py:48
+msgid "Low Bongo"
+msgstr "Alçaq bonqo"
+
+#: src/dialogs/midi_mapping_dialog.py:49
+msgid "Mute Hi Conga"
+msgstr "Boğuq yüksək konqa"
+
+#: src/dialogs/midi_mapping_dialog.py:50
+msgid "Open Hi Conga"
+msgstr "Açıq yüksək konqa"
+
+#: src/dialogs/midi_mapping_dialog.py:51
+msgid "Low Conga"
+msgstr "Alçaq konqa"
+
+#: src/dialogs/midi_mapping_dialog.py:52
+msgid "High Timbale"
+msgstr "Yüksək timbale"
+
+#: src/dialogs/midi_mapping_dialog.py:53
+msgid "Low Timbale"
+msgstr "Alçaq timbale"
+
+#: src/dialogs/midi_mapping_dialog.py:54
+msgid "High Agogo"
+msgstr "Yüksək aqoqo"
+
+#: src/dialogs/midi_mapping_dialog.py:55
+msgid "Low Agogo"
+msgstr "Alçaq aqoqo"
+
+#: src/dialogs/midi_mapping_dialog.py:56
+msgid "Cabasa"
+msgstr "Kabasa"
+
+#: src/dialogs/midi_mapping_dialog.py:57
+msgid "Maracas"
+msgstr "Marakas"
+
+#: src/dialogs/midi_mapping_dialog.py:58
+msgid "Short Whistle"
+msgstr "Qısa fit"
+
+#: src/dialogs/midi_mapping_dialog.py:59
+msgid "Long Whistle"
+msgstr "Uzun fit"
+
+#: src/dialogs/midi_mapping_dialog.py:60
+msgid "Short Guiro"
+msgstr "Qısa quiro"
+
+#: src/dialogs/midi_mapping_dialog.py:61
+msgid "Long Guiro"
+msgstr "Uzun quiro"
+
+#: src/dialogs/midi_mapping_dialog.py:62
+msgid "Claves"
+msgstr "Klaves"
+
+#: src/dialogs/midi_mapping_dialog.py:63
+msgid "Hi Wood Block"
+msgstr "Yüksək taxta blok"
+
+#: src/dialogs/midi_mapping_dialog.py:64
+msgid "Low Wood Block"
+msgstr "Alçaq taxta blok"
+
+#: src/dialogs/midi_mapping_dialog.py:65
+msgid "Mute Cuica"
+msgstr "Boğuq kuika"
+
+#: src/dialogs/midi_mapping_dialog.py:66
+msgid "Open Cuica"
+msgstr "Açıq kuika"
+
+#: src/dialogs/midi_mapping_dialog.py:67
+msgid "Mute Triangle"
+msgstr "Boğuq üçbucaq"
+
+#: src/dialogs/midi_mapping_dialog.py:68
+msgid "Open Triangle"
+msgstr "Açıq üçbucaq"
+
+#: src/dialogs/midi_mapping_dialog.py:78 src/ui/drum_grid_builder.py:342
+msgid "MIDI Mapping"
+msgstr "MIDI uyğunlaşdırması"
+
+#. Group 1: Note Assignment
+#: src/dialogs/midi_mapping_dialog.py:108
+msgid "Note Assignment"
+msgstr "Not təyinatı"
+
+#: src/dialogs/midi_mapping_dialog.py:111
+#, python-brace-format
+msgid "Assign a MIDI note for '{}'. This ensures correct playback when exporting."
+msgstr "'{}' üçün MIDI notu təyin edin. Bu, ixracda düzgün oxunmanı təmin edir."
+
+#. Action Row for Note
+#: src/dialogs/midi_mapping_dialog.py:118
+msgid "MIDI Note"
+msgstr "MIDI notu"
+
+#: src/dialogs/midi_mapping_dialog.py:119
+msgid "The note number to trigger"
+msgstr "İşə salınacaq notun nömrəsi"
+
+#. Group 2: Standard Instruments
+#: src/dialogs/midi_mapping_dialog.py:137
+msgid "Standard Instruments"
+msgstr "Standart alətlər"
+
+#: src/dialogs/midi_mapping_dialog.py:139
+msgid "Select a General MIDI instrument to automatically set the note."
+msgstr "Notu avtomatik təyin etmək üçün General MIDI aləti seçin."
+
+#: src/dialogs/midi_mapping_dialog.py:143
+msgid "Instrument Preset"
+msgstr "Hazır alət"
+
+#: src/dialogs/midi_mapping_dialog.py:186
+msgid "Save"
+msgstr "Saxla"
+
+#: src/dialogs/midi_mapping_dialog.py:229
+msgid "Custom Note"
+msgstr "Fərdi not"
+
+#: src/handlers/drag_drop_handler.py:299
+msgid "Sound replaced"
+msgstr "Səs əvəz edildi"
+
+#: src/handlers/drag_drop_handler.py:302
+msgid "Failed to replace sound"
+msgstr "Səsi əvəz etmək mümkün olmadı"
+
+#: src/handlers/drag_drop_handler.py:312
+msgid "Not a supported audio file"
+msgstr "Dəstəklənən səs faylı deyil"
+
+#: src/handlers/drag_drop_handler.py:320
+msgid "File not found"
+msgstr "Fayl tapılmadı"
+
+#: src/handlers/drag_drop_handler.py:325
+msgid "Selected item is not a file"
+msgstr "Seçilmiş element fayl deyil"
+
+#: src/handlers/drag_drop_handler.py:332
+#, python-brace-format
+msgid "File too large: {:.1f}MB (max 50MB)"
+msgstr "Fayl çox böyükdür: {:.1f}MB (maksimum 50MB)"
+
+#: src/handlers/drag_drop_handler.py:362
+msgid "No valid audio files found"
+msgstr "Etibarlı səs faylı tapılmadı"
+
+#: src/handlers/drag_drop_handler.py:402
+#, python-brace-format
+msgid "Error processing file: {}"
+msgstr "Fayl emal edilərkən xəta: {}"
+
+#: src/handlers/drag_drop_handler.py:433
+#, python-brace-format
+msgid "Added {} drum part, {} files skipped"
+msgstr "{} zərb hissəsi əlavə edildi, {} fayl ötürüldü"
+
+#: src/handlers/drag_drop_handler.py:439
+#, python-brace-format
+msgid "Added {} drum parts, {} files skipped"
+msgstr "{} zərb hissəsi əlavə edildi, {} fayl ötürüldü"
+
+#: src/handlers/drag_drop_handler.py:444
+#, python-brace-format
+msgid "Added {} drum parts"
+msgstr "{} zərb hissəsi əlavə edildi"
+
+#. Only show skipped message if no replacement happened
+#: src/handlers/drag_drop_handler.py:447
+#, python-brace-format
+msgid "{} files skipped"
+msgstr "{} fayl ötürüldü"
+
+#: src/handlers/file_dialog_handler.py:52
+msgid "Default Patterns"
+msgstr "Standart naxışlar"
+
+#: src/handlers/file_dialog_handler.py:92 src/handlers/file_dialog_handler.py:171
+msgid "MIDI files"
+msgstr "MIDI faylları"
+
+#: src/handlers/file_dialog_handler.py:98
+msgid "Open MIDI File"
+msgstr "MIDI faylını aç"
+
+#: src/handlers/file_dialog_handler.py:127
+msgid "Failed to open file"
+msgstr "Faylı açmaq mümkün olmadı"
+
+#: src/handlers/file_dialog_handler.py:165
+msgid "Failed to load pattern"
+msgstr "Naxışı yükləmək mümkün olmadı"
+
+#: src/handlers/file_dialog_handler.py:179
+msgid "Save Sequence"
+msgstr "Ardıcıllığı saxla"
+
+#: src/handlers/file_dialog_handler.py:205
+msgid "Add Audio Samples"
+msgstr "Səs nümunələri əlavə et"
+
+#: src/handlers/file_dialog_handler.py:227
+msgid "Audio files"
+msgstr "Səs faylları"
+
+#: src/utils/export_progress.py:76
+msgid "Preparing…"
+msgstr "Hazırlanır…"
+
+#: src/utils/export_progress.py:77
+msgid "Initializing…"
+msgstr "Hazırlanır…"
+
+#: src/utils/export_progress.py:79
+msgid "Rendering audio…"
+msgstr "Səs hazırlanır…"
+
+#: src/utils/export_progress.py:80
+msgid "Processing beats…"
+msgstr "Ritmlər emal edilir…"
+
+#: src/utils/export_progress.py:82
+msgid "Saving file…"
+msgstr "Fayl saxlanılır…"
+
+#: src/utils/export_progress.py:83
+msgid "Writing to disk…"
+msgstr "Diskə yazılır…"
+
+#: src/utils/export_progress.py:85
+msgid "Exporting…"
+msgstr "İxrac edilir…"
+
+#: src/utils/export_progress.py:86
+msgid "Processing…"
+msgstr "Emal edilir…"
+
+#: src/utils/name_utils.py:36
+msgid "Custom Sound"
+msgstr "Fərdi səs"
+
+#: src/ui/drum_grid_builder.py:327
+msgid "Preview"
+msgstr "Önizləmə"
+
+#: src/ui/drum_grid_builder.py:329
+msgid "Replace…"
+msgstr "Əvəz et…"
+
+#: src/ui/drum_grid_builder.py:332
+msgid "Replace with new sound"
+msgstr "Yeni səslə əvəz et"
+
+#: src/ui/drum_grid_builder.py:335
+msgid "Remove"
+msgstr "Sil"
+
+#: src/ui/drum_grid_builder.py:338
+msgid "At least one drum part must remain"
+msgstr "Ən azı bir zərb hissəsi qalmalıdır"
+
+#: src/ui/drum_grid_builder.py:345
+msgid "Configure MIDI note for export"
+msgstr "İxrac üçün MIDI notunu tənzimlə"
+
+#: src/ui/drum_grid_builder.py:402
+msgid "MIDI note updated"
+msgstr "MIDI notu yeniləndi"
+
+#: src/ui/drum_grid_builder.py:410
+msgid "Select New Sound"
+msgstr "Yeni səs seçin"
+
+#: src/ui/drum_grid_builder.py:424
+#, python-brace-format
+msgid "Removed drum part: {}"
+msgstr "Zərb hissəsi silindi: {}"
+
+#: src/ui/drum_grid_builder.py:429
+msgid "Failed to remove drum part"
+msgstr "Zərb hissəsini silmək mümkün olmadı"
+
+#. Update tooltip and accessibility with current BPM
+#: src/window.py:220
+#, python-brace-format
+msgid "{} Beats per Minute (BPM)"
+msgstr "Dəqiqədə {} vuruş (BPM)"
+
+#. Update button tooltip to show current volume level
+#: src/window.py:229
+#, python-brace-format
+msgid "{:.0f}% Volume"
+msgstr "Səs səviyyəsi {:.0f}%"
+
+#: src/window.py:262 src/window.ui:173
+msgid "Play"
+msgstr "Oyna"
+
+#: src/window.py:266
+msgid "Pause"
+msgstr "Fasilə ver"
+
+#: src/window.py:313
+msgid "Open"
+msgstr "Aç"
+
+#: src/window.py:331
+#, python-brace-format
+msgid "Added: {}"
+msgstr "Əlavə edildi: {}"
+
+#: src/window.py:346
+msgid "Failed to add custom sound"
+msgstr "Fərdi səsi əlavə etmək mümkün olmadı"
+
+#: src/window.py:353
+#, python-brace-format
+msgid "Replaced drum with: {}"
+msgstr "Zərb bununla əvəz edildi: {}"
+
+#: src/window.py:361
+msgid "Failed to replace drum sound"
+msgstr "Zərb səsini əvəz etmək mümkün olmadı"
+
+#: src/window.ui:52
+msgid "Open…"
+msgstr "Aç…"
+
+#: src/window.ui:54
+msgid "Open Pattern"
+msgstr "Naxışı aç"
+
+#: src/window.ui:57
+msgctxt "accessibility"
+msgid "Open Pattern"
+msgstr "Naxışı aç"
+
+#: src/window.ui:58
+msgid "Open Saved Drum Pattern"
+msgstr "Saxlanılmış zərb naxışını aç"
+
+#: src/window.ui:76
+msgid "Main Menu"
+msgstr "Əsas menyu"
+
+#: src/window.ui:78
+msgctxt "accessibility"
+msgid "Main Menu"
+msgstr "Əsas menyu"
+
+#: src/window.ui:79
+msgid "Access Keyboard Shortcuts and Application Information"
+msgstr "Klaviatura qısayolları və tətbiq haqqında məlumat"
+
+#: src/window.ui:86
+msgid "Export Audio…"
+msgstr "Səsi ixrac et…"
+
+#: src/window.ui:91
+msgctxt "accessibility"
+msgid "Export Audio…"
+msgstr "Səsi ixrac et…"
+
+#: src/window.ui:92
+msgid "Export Current Drum Pattern as Audio File"
+msgstr "Cari zərb naxışını səs faylı kimi ixrac et"
+
+#: src/window.ui:137
+msgid "BPM"
+msgstr "BPM"
+
+#: src/window.ui:142 src/window.ui:146
+msgid "Adjust Tempo In Beats per Minute (BPM)"
+msgstr "Tempi dəqiqədə vuruşla tənzimlə (BPM)"
+
+#: src/window.ui:145
+msgid "Tempo"
+msgstr "Temp"
+
+#: src/window.ui:187
+msgid "Adjust Volume"
+msgstr "Səs səviyyəsini tənzimlə"
+
+#: src/window.ui:210
+msgid "Clear"
+msgstr "Təmizlə"
+
+#: src/window.ui:211
+msgid "Clear the Drum Pattern"
+msgstr "Zərb naxışını təmizlə"
+
+#: src/window.ui:226
+msgid "_Add Samples…"
+msgstr "_Nümunələr əlavə et…"
+
+#: src/window.ui:230
+msgid "_Save Pattern…"
+msgstr "_Naxışı saxla…"
+
+#: src/window.ui:236
+msgid "_Reset to Defaults"
+msgstr "_Standarta sıfırla"
+
+#: src/window.ui:242
+msgid "_Keyboard Shortcuts"
+msgstr "_Klaviatura qısayolları"
+
+#: src/window.ui:246
+msgid "_About Drum Machine"
+msgstr "Zərb maşını _haqqında"
+
+#: src/gtk/shortcuts-dialog.blp:6
+msgctxt "shortcut window"
+msgid "General"
+msgstr "Ümumi"
+
+#: src/gtk/shortcuts-dialog.blp:9
+msgctxt "shortcut window"
+msgid "Show Shortcuts"
+msgstr "Qısayolları göstər"
+
+#: src/gtk/shortcuts-dialog.blp:14
+msgctxt "shortcut window"
+msgid "Quit"
+msgstr "Çıx"
+
+#: src/gtk/shortcuts-dialog.blp:20
+msgctxt "shortcut window"
+msgid "Playback"
+msgstr "Oxutma"
+
+#: src/gtk/shortcuts-dialog.blp:23
+msgctxt "shortcut window"
+msgid "Play/Pause"
+msgstr "Başlat/Fasilə ver"
+
+#: src/gtk/shortcuts-dialog.blp:28
+msgctxt "shortcut window"
+msgid "Clear All"
+msgstr "Hamısını təmizlə"
+
+#: src/gtk/shortcuts-dialog.blp:34
+msgctxt "shortcut window"
+msgid "BPM & Volume"
+msgstr "BPM və səs səviyyəsi"
+
+#: src/gtk/shortcuts-dialog.blp:37
+msgctxt "shortcut window"
+msgid "Increase BPM"
+msgstr "BPM-i artır"
+
+#: src/gtk/shortcuts-dialog.blp:42
+msgctxt "shortcut window"
+msgid "Decrease BPM"
+msgstr "BPM-i azalt"
+
+#: src/gtk/shortcuts-dialog.blp:47
+msgctxt "shortcut window"
+msgid "Increase Volume"
+msgstr "Səs səviyyəsini artır"
+
+#: src/gtk/shortcuts-dialog.blp:52
+msgctxt "shortcut window"
+msgid "Decrease Volume"
+msgstr "Səs səviyyəsini azalt"
+
+#: src/gtk/shortcuts-dialog.blp:57
+msgctxt "shortcut window"
+msgid "Mute"
+msgstr "Səssiz"
+
+#: src/gtk/shortcuts-dialog.blp:63
+msgctxt "shortcut window"
+msgid "Pattern"
+msgstr "Naxış"
+
+#: src/gtk/shortcuts-dialog.blp:66
+msgctxt "shortcut window"
+msgid "Load Pattern"
+msgstr "Naxışı yüklə"
+
+#: src/gtk/shortcuts-dialog.blp:71
+msgctxt "shortcut window"
+msgid "Save Pattern"
+msgstr "Naxışı saxla"
+
+#: src/gtk/shortcuts-dialog.blp:76
+msgctxt "shortcut window"
+msgid "Export Audio"
+msgstr "Səsi ixrac et"
+
+#: src/gtk/shortcuts-dialog.blp:82
+msgctxt "shortcut window"
+msgid "Navigation"
+msgstr "Naviqasiya"
+
+#: src/gtk/shortcuts-dialog.blp:85
+msgctxt "shortcut window"
+msgid "Go to Instrument"
+msgstr "Alətə keç"
+
+#: src/gtk/shortcuts-dialog.blp:90
+msgctxt "shortcut window"
+msgid "Previous Page"
+msgstr "Əvvəlki səhifə"
+
+#: src/gtk/shortcuts-dialog.blp:95
+msgctxt "shortcut window"
+msgid "Next Page"
+msgstr "Növbəti səhifə"
+
+#: src/gtk/save-changes-dialog.blp:5
+msgid "Save Changes?"
+msgstr "Dəyişikliklər saxlanılsın?"
+
+#: src/gtk/save-changes-dialog.blp:6
+msgid "Current pattern contains unsaved changes. Changes which are not saved will be permanently lost."
+msgstr "Cari naxışda saxlanılmamış dəyişikliklər var. Saxlanılmayan dəyişikliklər həmişəlik itəcək."
+
+#. Translators: Cancel the operation
+#: src/gtk/save-changes-dialog.blp:14 src/gtk/reset-defaults-dialog.blp:13
+msgid "_Cancel"
+msgstr "İ_mtina et"
+
+#. Translators: Discard all changes
+#: src/gtk/save-changes-dialog.blp:15
+msgid "_Discard"
+msgstr "_Ləğv et"
+
+#. Translators: Save current changes
+#: src/gtk/save-changes-dialog.blp:16
+msgid "_Save"
+msgstr "_Saxla"
+
+#: src/gtk/audio-export-dialog.blp:6 src/gtk/audio-export-dialog.blp:101
+msgid "Export Audio"
+msgstr "Səsi ixrac et"
+
+#: src/gtk/audio-export-dialog.blp:44
+msgid "Audio Format"
+msgstr "Səs formatı"
+
+#: src/gtk/audio-export-dialog.blp:50
+msgid "Repeat Count"
+msgstr "Təkrar sayı"
+
+#: src/gtk/audio-export-dialog.blp:51
+msgid "How many times to repeat the pattern"
+msgstr "Naxışın neçə dəfə təkrarlanacağı"
+
+#: src/gtk/audio-export-dialog.blp:64
+msgid "Metadata"
+msgstr "Metaverilənlər"
+
+#: src/gtk/audio-export-dialog.blp:67
+msgid "Artist Name"
+msgstr "İfaçı adı"
+
+#: src/gtk/audio-export-dialog.blp:72
+msgid "Song Name"
+msgstr "Mahnının adı"
+
+#: src/gtk/audio-export-dialog.blp:77
+msgid "Cover Art"
+msgstr "Üz qabığı"
+
+#: src/gtk/audio-export-dialog.blp:81
+msgid "Choose File…"
+msgstr "Fayl seç…"
+
+#: src/gtk/audio-export-dialog.blp:110
+msgid "Cancel Export"
+msgstr "İxracdan imtina et"
+
+#: src/gtk/reset-defaults-dialog.blp:5
+msgid "Reset to Defaults?"
+msgstr "Standarta sıfırlansın?"
+
+#: src/gtk/reset-defaults-dialog.blp:6
+msgid "This will clear the current pattern and restore all samples, BPM, and volume to their default values. This action cannot be undone."
+msgstr "Bu, cari naxışı təmizləyəcək və bütün nümunələri, BPM-i və səs səviyyəsini standart dəyərlərinə qaytaracaq. Bu gedişatı geri qaytarmaq olmaz."
+
+#. Translators: Reset to defaults
+#: src/gtk/reset-defaults-dialog.blp:14
+msgid "_Reset"
+msgstr "_Sıfırla"
